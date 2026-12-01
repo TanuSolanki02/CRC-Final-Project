@@ -18,11 +18,7 @@ RailConnect is a backend API built with FastAPI, SQLModel, and SQLite for bookin
 
 ## Installation & Setup
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/ujjwalbhar/railconnect.git
-   cd railconnect
-   ```
+1. Clone the repository
 
 2. Create a `.env` file from `.env.example`:
    ```bash
